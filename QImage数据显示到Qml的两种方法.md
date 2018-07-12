@@ -96,3 +96,5 @@ public:
     }
 };
 ```
+# 4. 运行效果
+![运行效果](https://github.com/QtDemo/ImageProvider/blob/master/Screen/main_cpp.png?raw=true)
